@@ -63,47 +63,54 @@ Quadra "1" --> "0..*" Bloqueio : possui
 - O modelo foi derivado dos casos de uso de reserva, cancelamento e gerenciamento de quadras.
 
 ## 2. Prototipação
-A ferramenta indicada para a entrega é **Figma**. As telas devem ser criadas e conectadas no Figma; os quadros abaixo definem os elementos e a navegação que deverão aparecer no protótipo. **Adicionar nesta página capturas reais do Figma e, opcionalmente, o link interativo após criá-lo.**
 
-| Tela | Elementos principais | Objetivo |
-|---|---|---|
-| 1. Login | E-mail, senha, Entrar, Criar conta | Autenticar usuário |
-| 2. Cadastro | Nome, e-mail, senha, Cadastrar | Criar conta de jogador |
-| 3. Disponibilidade | Data, lista de quadras, horários, Reservar | Encontrar horário livre |
-| 4. Confirmar reserva | Quadra, data, início/fim, Confirmar, Voltar | Revisar dados antes da reserva |
-| 5. Minhas reservas | Lista de reservas, status, Cancelar | Consultar e cancelar agendamentos |
-| 6. Painel administrativo | Quadras, horários, bloqueios, reservas | Acessar funções do administrador |
-| 7. Gerenciar quadras | Nova quadra, editar, ativar/desativar | Manter cadastro de quadras |
-| 8. Bloquear horário | Quadra, data, início/fim, motivo, Salvar | Registrar manutenção |
+<html>
+<body>
+<!--StartFragment-->
+Tela | Elementos principais | Objetivo
+-- | -- | --
+1. Login | E-mail, senha e botão Entrar | Autenticar o usuário
+2. Cadastro | Nome, e-mail e senha | Criar conta de jogador
+3. Quadras | Lista de quadras e botão de consulta | Visualizar quadras disponíveis
+4. Datas e horários | Data, horários e seleção de quadra | Encontrar horário disponível
+5. Confirmação de reserva | Dados da reserva e botão Confirmar | Confirmar o agendamento
+6. Minhas reservas | Lista de reservas e cancelamento | Gerenciar reservas realizadas
+7. Painel administrativo | Quadras, horários e reservas | Gerenciar o sistema
+8. Bloqueio de horários | Quadra, data, horário e motivo | Registrar períodos de manutenção
+
+<!--EndFragment-->
+</body>
+</html>
 
 ### Fluxos de navegação
 **Jogador:** Login → Disponibilidade → Confirmar reserva → Minhas reservas → Cancelar (opcional).
 
 **Administrador:** Login → Painel administrativo → Gerenciar quadras / Configurar horários / Bloquear horário / Consultar reservas.
 
-### Wireframes de referência (baixa fidelidade)
-```text
-TELA 3 — DISPONIBILIDADE
-+------------------------------------------+
-| TennisBook          Minhas reservas | Sair|
-| Data: [__/__/____]   [Pesquisar]          |
-| Quadra 1 (Saibro)                        |
-| [08:00] [09:00] [10:00] [11:00]           |
-| Quadra 2 (Rápida)                        |
-| [08:00] [09:00] [10:00] [11:00]           |
-+------------------------------------------+
+### Protótipos desenvolvidos no Figma
 
-TELA 4 — CONFIRMAR RESERVA
-+------------------------------------------+
-| Confirmar reserva                         |
-| Quadra: Quadra 1                          |
-| Data: 25/11/2026                         |
-| Horário: 09:00 às 10:00                   |
-| [Voltar]              [Confirmar]         |
-+------------------------------------------+
-```
+Os protótipos do TennisBook foram desenvolvidos no Figma com o objetivo de representar as principais funcionalidades do sistema e facilitar a compreensão da interface.
 
-### Evidências do protótipo
-- **Capturas das telas no Figma:** inserir imagens exportadas.
-- **Link interativo:** inserir URL compartilhável do Figma.
-- **Teste de navegação:** verificar que botões principais levam às telas previstas.
+#### Tela 1 — Login
+<img width="1120" height="800" alt="01 · Login" src="https://github.com/user-attachments/assets/1cc779a9-5e93-4d11-abbe-87b3d276ccf6" />
+
+#### Tela 2 — Cadastro de jogador
+<img width="1120" height="800" alt="02 · Cadastro de jogador" src="https://github.com/user-attachments/assets/0540a06f-ad49-49f3-b61e-5e5d43e3b00b" />
+
+#### Tela 3 — Consulta de quadras
+<img width="1120" height="800" alt="03 · Quadras" src="https://github.com/user-attachments/assets/6ff7340e-c87a-4286-a7ac-7a61af75ddc2" />
+
+#### Tela 4 — Datas e horários disponíveis
+<img width="1120" height="800" alt="04 · Datas e horários" src="https://github.com/user-attachments/assets/80ba9c32-3ecf-49a8-a397-e6e73bc744db" />
+
+#### Tela 5 — Confirmação de reserva
+<img width="1120" height="800" alt="05 · Confirmação de reserva" src="https://github.com/user-attachments/assets/dfab2194-8161-4c86-9dc7-b75ca554d983" />
+
+#### Tela 6 — Minhas reservas
+<img width="1120" height="800" alt="06 · Minhas reservas" src="https://github.com/user-attachments/assets/c8f4adaf-e827-4eee-a318-9eccfb69aa66" />
+
+#### Tela 7 — Painel administrativo
+<img width="1120" height="800" alt="07 · Painel administrativo" src="https://github.com/user-attachments/assets/0a2590bb-6003-46f4-bedc-be3334a13fcc" />
+
+#### Tela 8 — Bloqueio de horários para manutenção
+<img width="1120" height="800" alt="08 · Bloqueio para manutenção" src="https://github.com/user-attachments/assets/a6c09e77-d017-438d-9b6b-61639ea13034" />

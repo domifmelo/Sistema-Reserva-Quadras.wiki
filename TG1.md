@@ -82,36 +82,6 @@ O **TennisBook** é um sistema web de reserva de quadras de tênis. O jogador cr
 **Pós-condição de falha:** nenhuma nova reserva é registrada.
 
 ### Diagrama UML de casos de uso
-O código abaixo usa PlantUML; exporte o diagrama como PNG e insira a imagem na Wiki.
 
-```plantuml
-@startuml
-left to right direction
-actor Jogador
-actor Administrador
-rectangle TennisBook {
-  usecase "Cadastrar conta" as UC01
-  usecase "Entrar no sistema" as UC02
-  usecase "Consultar disponibilidade" as UC03
-  usecase "Reservar quadra" as UC04
-  usecase "Consultar minhas reservas" as UC05
-  usecase "Cancelar reserva" as UC06
-  usecase "Gerenciar quadras" as UC07
-  usecase "Configurar horários" as UC08
-  usecase "Bloquear quadra" as UC09
-  usecase "Consultar reservas" as UC10
-}
-Jogador --> UC01
-Jogador --> UC02
-Jogador --> UC03
-Jogador --> UC04
-Jogador --> UC05
-Jogador --> UC06
-Administrador --> UC02
-Administrador --> UC07
-Administrador --> UC08
-Administrador --> UC09
-Administrador --> UC10
-UC04 ..> UC03 : <<include>>
-@enduml
-```
+
+<img width="779" height="671" alt="image" src="https://github.com/user-attachments/assets/bbde4f8c-1692-4d97-9753-78e17457ba3b" />

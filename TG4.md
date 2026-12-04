@@ -40,7 +40,7 @@ end
 **ReservaController** recebe a operação da interface e coordena a chamada ao serviço. A interface não executa diretamente as regras de negócio.
 
 ### Especialista na Informação (Information Expert)
-### Especialista na Informação (Information Expert)
+
 
 **ReservaService** coordena a aplicação das regras de negócio.
 **ReservaRepository** realiza a verificação final de disponibilidade

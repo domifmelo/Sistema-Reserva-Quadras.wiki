@@ -40,7 +40,12 @@ end
 **ReservaController** recebe a operação da interface e coordena a chamada ao serviço. A interface não executa diretamente as regras de negócio.
 
 ### Especialista na Informação (Information Expert)
-**ReservaService**, com acesso aos dados das reservas, horários de funcionamento e bloqueios, aplica as regras de disponibilidade e limite de reservas. **Reserva** conhece seus próprios dados e status.
+### Especialista na Informação (Information Expert)
+
+**ReservaService** coordena a aplicação das regras de negócio.
+**ReservaRepository** realiza a verificação final de disponibilidade
+e conflitos dentro de uma transação. **Reserva** conhece seus
+próprios dados e status.
 
 ### Criador (Creator)
 **ReservaService** organiza a criação de uma **Reserva** após validar as condições, pois é responsável pelo processo de registro. A persistência efetiva fica no repositório.

@@ -47,4 +47,4 @@ Disciplina: Modelagem de Sistemas
 
 Projeto: TennisBook
 
-Equipe: A definir.
+Equipe: Domingos Melo - 10402402

@@ -4,26 +4,7 @@
 Foi escolhida uma **arquitetura em camadas** para separar interface, aplicação, domínio e infraestrutura. Essa organização é simples e adequada ao tamanho do TennisBook.
 
 ### Diagrama UML de pacotes
-```mermaid
-flowchart TB
-  subgraph AP[Pacote apresentacao]
-    T[Telas e componentes visuais]
-  end
-  subgraph APP[Pacote aplicacao]
-    C[Controladores e casos de uso]
-  end
-  subgraph DOM[Pacote dominio]
-    E[Entidades e regras de negocio]
-  end
-  subgraph INF[Pacote infraestrutura]
-    R[Repositorios e acesso a dados]
-  end
-  T --> C
-  C --> E
-  C --> R
-  R --> E
-  R --> BD[(Banco de Dados)]
-```
+<img width="1013" height="368" alt="image" src="https://github.com/user-attachments/assets/033f7da3-2680-49c7-8e1b-312355a1986b" />
 
 ## Organização sugerida
 ```text

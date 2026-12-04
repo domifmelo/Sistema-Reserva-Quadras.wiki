@@ -3,19 +3,8 @@
 ## Visão de alto nível
 O TennisBook foi concebido como uma aplicação web com interface, API e banco de dados. O desenho abaixo apresenta os principais módulos e as dependências entre eles.
 
-```mermaid
-flowchart LR
-  J[Jogador ou Administrador] --> UI[Interface Web]
-  UI --> API[API / Controladores]
-  API --> AUTH[Autenticação e Acesso]
-  API --> RES[Gestão de Reservas]
-  API --> QUA[Gestão de Quadras e Horários]
-  RES --> QUA
-  RES --> PERSIST[Camada de Persistência]
-  QUA --> PERSIST
-  AUTH --> PERSIST
-  PERSIST --> DB[(Banco de Dados)]
-```
+<img width="1011" height="159" alt="image" src="https://github.com/user-attachments/assets/0d587e9f-eb25-497e-8375-58e58cbda247" />
+
 
 ## Responsabilidades dos componentes
 | Componente | Função |

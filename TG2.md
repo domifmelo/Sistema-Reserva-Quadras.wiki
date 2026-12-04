@@ -64,23 +64,16 @@ Quadra "1" --> "0..*" Bloqueio : possui
 
 ## 2. Prototipação
 
-<html>
-<body>
-<!--StartFragment-->
-Tela | Elementos principais | Objetivo
--- | -- | --
-1. Login | E-mail, senha e botão Entrar | Autenticar o usuário
-2. Cadastro | Nome, e-mail e senha | Criar conta de jogador
-3. Quadras | Lista de quadras e botão de consulta | Visualizar quadras disponíveis
-4. Datas e horários | Data, horários e seleção de quadra | Encontrar horário disponível
-5. Confirmação de reserva | Dados da reserva e botão Confirmar | Confirmar o agendamento
-6. Minhas reservas | Lista de reservas e cancelamento | Gerenciar reservas realizadas
-7. Painel administrativo | Quadras, horários e reservas | Gerenciar o sistema
-8. Bloqueio de horários | Quadra, data, horário e motivo | Registrar períodos de manutenção
-
-<!--EndFragment-->
-</body>
-</html>
+| Tela | Elementos principais | Objetivo |
+|---|---|---|
+| 1. Login | E-mail, senha e botão Entrar | Autenticar o usuário |
+| 2. Cadastro | Nome, e-mail e senha | Criar conta de jogador |
+| 3. Quadras | Lista de quadras e botão de consulta | Visualizar quadras |
+| 4. Datas e horários | Data, horários e seleção de quadra | Encontrar horário disponível |
+| 5. Confirmação de reserva | Dados da reserva e botão Confirmar | Confirmar o agendamento |
+| 6. Minhas reservas | Lista de reservas e cancelamento | Gerenciar reservas realizadas |
+| 7. Painel administrativo | Quadras, horários e reservas | Gerenciar o sistema |
+| 8. Bloqueio de horários | Quadra, data, horário e motivo | Registrar períodos de manutenção |
 
 ### Fluxos de navegação
 **Jogador:** Login → Disponibilidade → Confirmar reserva → Minhas reservas → Cancelar (opcional).

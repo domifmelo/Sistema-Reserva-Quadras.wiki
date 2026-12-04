@@ -107,3 +107,7 @@ Os protótipos do TennisBook foram desenvolvidos no Figma com o objetivo de repr
 
 #### Tela 8 — Bloqueio de horários para manutenção
 <img width="1120" height="800" alt="08 · Bloqueio para manutenção" src="https://github.com/user-attachments/assets/a6c09e77-d017-438d-9b6b-61639ea13034" />
+
+### Link do protótipo interativo
+
+[Acessar protótipo TennisBook no Figma](https://www.figma.com/design/ApUKkX8PKFXUUxgtStkGEg/Sem-t%C3%ADtulo?node-id=0-1&t=xwWF0N7NTFMBmskI-1)

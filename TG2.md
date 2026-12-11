@@ -11,8 +11,10 @@ A modelagem foi construída a partir dos substantivos e responsabilidades encont
 | HorarioFuncionamento | diaSemana, inicio, fim | Determinar horários permitidos |
 | Reserva | inicio, fim, status, criadaEm | Registrar agendamento de jogador |
 | Bloqueio | inicio, fim, motivo | Registrar período de manutenção |
+
 **Relacionamentos:** um usuário pode ter várias reservas; cada reserva pertence a um usuário e a uma quadra; cada quadra pode ter várias reservas, horários de funcionamento e bloqueios. O perfil do usuário distingue jogador e administrador.
 
+### Diagrama de classes de domínio
 <img width="559" height="277" alt="image" src="https://github.com/user-attachments/assets/d91461d9-8b0c-4f06-93a9-dad35d53bf1d" />
 
 

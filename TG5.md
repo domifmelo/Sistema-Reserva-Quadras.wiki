@@ -3,7 +3,8 @@
 ## Visão de alto nível
 O TennisBook foi concebido como uma aplicação web com interface, API e banco de dados. O desenho abaixo apresenta os principais módulos e as dependências entre eles.
 
-<img width="1011" height="159" alt="image" src="https://github.com/user-attachments/assets/0d587e9f-eb25-497e-8375-58e58cbda247" />
+
+<img width="922" height="872" alt="image" src="https://github.com/user-attachments/assets/4cd075e1-3afe-42ac-9f5a-81487fe756f8" />
 
 
 ## Responsabilidades dos componentes

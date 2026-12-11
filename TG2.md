@@ -6,54 +6,15 @@ A modelagem foi construída a partir dos substantivos e responsabilidades encont
 ### Classes e responsabilidades
 | Classe | Principais atributos | Responsabilidade |
 |---|---|---|
-| Usuario | id, nome, email, senhaHash, perfil | Identificação e autenticação |
-| Quadra | id, nome, tipoPiso, ativa | Representar quadra reservável |
-| HorarioFuncionamento | id, diaSemana, inicio, fim | Determinar horários permitidos |
-| Reserva | id, inicio, fim, status, criadaEm | Registrar agendamento de jogador |
-| Bloqueio | id, inicio, fim, motivo | Registrar período de manutenção |
-
+| Usuario | nome, email, senhaHash, perfil | Identificação e autenticação |
+| Quadra | nome, tipoPiso, ativa | Representar quadra reservável |
+| HorarioFuncionamento | diaSemana, inicio, fim | Determinar horários permitidos |
+| Reserva | inicio, fim, status, criadaEm | Registrar agendamento de jogador |
+| Bloqueio | inicio, fim, motivo | Registrar período de manutenção |
 **Relacionamentos:** um usuário pode ter várias reservas; cada reserva pertence a um usuário e a uma quadra; cada quadra pode ter várias reservas, horários de funcionamento e bloqueios. O perfil do usuário distingue jogador e administrador.
 
-### Diagrama de classes de domínio
-```mermaid
-classDiagram
-class Usuario {
-  +id: int
-  +nome: String
-  +email: String
-  +senhaHash: String
-  +perfil: Perfil
-}
-class Quadra {
-  +id: int
-  +nome: String
-  +tipoPiso: String
-  +ativa: boolean
-}
-class HorarioFuncionamento {
-  +id: int
-  +diaSemana: int
-  +inicio: Time
-  +fim: Time
-}
-class Reserva {
-  +id: int
-  +inicio: DateTime
-  +fim: DateTime
-  +status: StatusReserva
-  +criadaEm: DateTime
-}
-class Bloqueio {
-  +id: int
-  +inicio: DateTime
-  +fim: DateTime
-  +motivo: String
-}
-Usuario "1" --> "0..*" Reserva : realiza
-Quadra "1" --> "0..*" Reserva : recebe
-Quadra "1" --> "0..*" HorarioFuncionamento : possui
-Quadra "1" --> "0..*" Bloqueio : possui
-```
+<img width="559" height="277" alt="image" src="https://github.com/user-attachments/assets/d91461d9-8b0c-4f06-93a9-dad35d53bf1d" />
+
 
 ### Decisões e refinamentos
 - Não criamos uma classe separada de pagamento, pois esta versão não realiza cobranças.

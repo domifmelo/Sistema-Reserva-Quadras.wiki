@@ -4,7 +4,7 @@
 Foi escolhida uma **arquitetura em camadas** para separar interface, aplicação, domínio e infraestrutura. Essa organização é simples e adequada ao tamanho do TennisBook.
 
 ### Diagrama UML de pacotes
-<img width="1013" height="368" alt="image" src="https://github.com/user-attachments/assets/033f7da3-2680-49c7-8e1b-312355a1986b" />
+<img width="1387" height="812" alt="image" src="https://github.com/user-attachments/assets/57bf87b4-7b5e-431b-ad5c-5821b1b7ad2c" />
 
 ## Organização sugerida
 ```text
